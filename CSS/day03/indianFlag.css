@@ -1,0 +1,29 @@
+#container{
+    height: 210px;
+    width: 300px;
+    background-color: white;
+    position: relative;
+}
+#orange{
+    height: 70px;
+    width: 300px;
+    background-color: orange;
+}
+#green{
+    height: 70px;
+    width: 300px;
+    background-color: green;
+    position: absolute;
+    top: 140px;
+}
+#white{
+    height: 70px;
+    width: 300px;
+    position: relative;
+}
+#Ashoka_Chakra{
+  position: absolute;
+  left: 125px;
+  top: 10px;
+  
+}
